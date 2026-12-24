@@ -1,3 +1,4 @@
 tokens = 2000
-cost = tokens / 1000 *  0.30
+Rate = 0.30
+cost = tokens / 1000 *  Rate
 print(cost)
